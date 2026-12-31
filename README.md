@@ -1,18 +1,103 @@
-# 💫 About Me:
-## 🚀 About Me<br><br>- 🔭 I'm currently working on **Full-Stack Develpoment**<br>- 👯 I'm looking to collaborate on **Open Source Backend & Full Stack Projects**<br>- 🤝 I'm looking for help with **System Design, Microservices, and Scalable Architectures**<br>- 🌱 I'm currently learning **Node.js, Express.js, PostgreSQL, Redis, Docker, React, TypeScript, and AWS**<br>- 💬 Ask me about **JavaScript, Node.js, Express, REST APIs, MongoDB, PostgreSQL, React, and Git**<br>- ⚡ Fun fact: **I love building production-grade backend systems and learning new technologies every day.**
+# Hey, I'm Deekshith 👋
 
+### Full-Stack Developer | Building Real-World Software
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/deekshith-rao) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:deekshitho2607@gmail.com) 
+I enjoy turning ideas into practical software solutions. I'm focused on understanding how applications work under the hood, writing maintainable code, and building systems that solve real problems.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=deekshith2607&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=deekshith2607&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=deekshith2607&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🚀 Currently building full-stack applications.
+- 🌱 Learning TypeScript, Next.js, and system design.
+- 🧠 Strengthening Data Structures & Algorithms.
+- 🤖 Exploring Agentic AI and modern AI engineering.
+- 🎯 Working towards becoming a strong software engineer.
 
 ---
-[![](https://komarev.com/ghpvc/?username=deekshith2607&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+**Frontend**
+
+`HTML` `CSS` `JavaScript` `React` `Redux Toolkit` `Tailwind CSS`
+
+**Backend**
+
+`Node.js` `Express.js` `MongoDB` `Redis` `REST APIs`
+
+**Languages**
+
+`JavaScript` `Python` `C++`
+
+**Tools & Platforms**
+
+`Git` `GitHub` `VS Code` `Postman` `Vercel` `Appwrite`
+
+**Currently Exploring**
+
+`TypeScript` `Next.js` `SQL` `System Design` `Agentic AI`
+
+---
+
+## 🚀 Featured Projects
+
+### FestFlow
+A full-stack event and ticket management platform focused on event organization, ticketing, and entry validation.
+
+### URL Shortener
+A URL shortening application exploring backend architecture, authentication, Redis, and efficient redirection.
+
+### AI Chatbot
+An AI-powered conversational application with a React frontend and backend-integrated AI functionality.
+
+---
+
+## 📚 Current Learning Journey
+
+- Strengthening problem-solving skills through DSA.
+- Understanding JavaScript and TypeScript deeply.
+- Building production-oriented applications with React and Next.js.
+- Learning backend architecture and system design.
+- Exploring AI-powered applications and agentic workflows.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=deekshith2607&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deekshith2607&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=deekshith2607&theme=tokyonight&hide_border=true" />
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deekshith2607&theme=tokyo-night&hide_border=true" />
+</p>
+
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=deekshith2607&label=Profile%20Views&color=blueviolet&style=flat-square" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+- 🌐 Portfolio: [TheDevsLogic](https://thedevslogic.com)
+- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- 📧 Email: YOUR_EMAIL
+
+---
+
+<p align="center">
+  <i>Building consistently. Learning continuously. Engineering thoughtfully.</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
