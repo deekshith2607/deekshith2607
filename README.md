@@ -60,28 +60,6 @@ I focus on understanding how applications work under the hood, writing maintaina
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-<h3>🔗 URL Shortener</h3>
-<p>A URL shortening application exploring backend architecture, authentication, Redis caching and efficient redirection.</p>
-</td>
-<td width="50%">
-<h3>🤖 AI Chatbot</h3>
-<p>An AI-powered conversational application with React and backend-integrated AI functionality.</p>
-</td>
-</tr>
-<tr>
-<td colspan="2">
-<h3>🎟️ FestFlow</h3>
-<p>A full-stack event and ticket management platform focused on event organization, ticketing, payment workflows and entry validation. Currently exploring production-grade architecture.</p>
-</td>
-</tr>
-</table>
-
----
 
 ## 📚 Current Learning Journey
 
@@ -101,13 +79,6 @@ I focus on understanding how applications work under the hood, writing maintaina
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=deekshith2607&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deekshith2607&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 🔥 Contribution Streak
 
 <p align="center">
@@ -125,7 +96,7 @@ I focus on understanding how applications work under the hood, writing maintaina
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://thedevslogic.com">
+  <a href="https://thedevslogic.netlify.app">
     <img src="https://img.shields.io/badge/Portfolio-TheDevsLogic-blue?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/deekshith-rao-103a03364/">
